@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "DynaPuff", system-ui;
+    font-weight: 500;
+    font-style: normal;
+    background: rgb(210, 233, 147);
+}
+
+.browser {
+    max-width: 2000px;
+    margin: auto;
+    background: rgb(255, 255, 255);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+.navbar {
+    background: rgb(170, 17, 17);
+    padding: 35px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: blue;
+}
+
+.hero {
+    background: rgb(252, 252, 252);
+    justify-content: center;
+    padding: 30px 20px;
+    gap: 55px;
+    display: flex;
+    min-height: 250px;
+}
+
+.profile-icon {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: rgb(156, 17, 17);
+    border: 2px solid rgba(97, 3, 3, 0.815);
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.profile-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.head {
+    width: 43px;
+    height: 43px;
+    position: absolute;
+    top: 10px;
+    left: 50px;
+}
+
+.body {
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    bottom: 0;
+    left: 24px;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    font-weight: 500;
+    margin-bottom: 3px;
+}
+
+.hero-text p {
+    font-size: 25px;
+    color: rgb(116, 21, 21);
+    line-height: 1.5;
+}
+
+.projects {
+    padding: 15px 29px 21px;
+    margin-bottom: 10px;
+    background: rgb(20, 1, 1);
+}
+
+.projects h2 {
+    font-size: 30px;
+    margin-bottom: 18px;
+    color: yellowgreen;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.projects-card {
+    background: rgb(170, 17, 17);
+    padding: 24px;
+    border-radius: 40px;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.projects-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.4);
+}
+
+.project-image {
+    height: 100px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 29px;
+    font-weight: 50;
+    margin-bottom: 24px;
+}
+
+.project-one {
+    background: rgb(255, 255, 255);
+    color: rgb(5, 5, 5);
+}
+
+.project-two {
+    background: rgb(51, 145, 51);
+    color: rgb(126, 40, 40);
+}
+
+.project-three {
+    background: rgb(139, 117, 117);
+    color: rgb(90, 154, 165);
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.line {
+    height: 13px;
+    background: white;
+    border-radius: 10px;
+}
+
+.line-long {
+    width: 90%;
+}
+
+.line-short {
+    width: 53%;
+}
+.contact{
+    background: rgb(41, 0, 0);
+    padding: 40px 80px 30px ;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+}
+.contact-text h2{
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+.contact-text p{
+    font-size: 20px;
+    color: aqua;
+}
+.contact-form{
+    display:flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 12px 20px;
+    border: 1px solid rgb(129, 16, 16);
+    border-radius: 50px;
+   font-family: "Unkempt", cursive;;
+   font-size: 20px;
+   outline: none;
+   background: rgb(228, 212, 212);
+}
+.contact-form input{
+    height: 85px;
+    resize: vertical;
+}
+.contact-form input.focus,
+.contact-form textarea:focus{
+    border-color: blue;
+}
+.contact-form button{
+    width: 150px;
+    padding: 5px;
+    border: none;
+    border-radius: 30px;
+    background: rgba(107, 8, 8, 0.685);
+    color: rgb(0, 0, 0);
+    font-family: "Unkempt", cursive;;
+    font-size: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+.contact-form button:hover{
+    background: rgb(168, 21, 21);
+}
